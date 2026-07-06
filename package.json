@@ -1,0 +1,31 @@
+{
+  "name": "commit-crimes",
+  "version": "1.0.0",
+  "description": "Every repo hides crimes. Expose yours. A zero-dependency CLI that puts your git history on trial — offline, no AI, no API keys.",
+  "bin": {
+    "commit-crimes": "./commit-crimes.js"
+  },
+  "files": [
+    "commit-crimes.js"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "fun",
+    "roast",
+    "commit",
+    "terminal",
+    "developer-tools",
+    "humor"
+  ],
+  "author": "Star",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aucai/commit-crimes.git"
+  },
+  "homepage": "https://github.com/aucai/commit-crimes#readme"
+}

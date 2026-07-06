@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+  <style>
+    .l { opacity: 0; animation: reveal 14s linear infinite; }
+    @keyframes reveal { to { opacity: 1; } }
+    .d1 { animation-delay: .4s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d2 { animation-delay: 1.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d3 { animation-delay: 2.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d4 { animation-delay: 3.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d5 { animation-delay: 4.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d6 { animation-delay: 5.4s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .d7 { animation-delay: 6.8s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    .white { fill: #e6e6e6; } .gray { fill: #8a8a99; } .red { fill: #ff5f56; }
+    .green { fill: #4ade80; } .cyan { fill: #67e8f9; } .yellow { fill: #fbbf24; }
+  </style>
+
+  <rect width="660" height="460" rx="12" fill="#16161e"/>
+  <circle cx="24" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="22" r="6" fill="#27c93f"/>
+  <text x="330" y="27" text-anchor="middle" class="gray" font-size="12">~/my-app — npx commit-crimes</text>
+
+  <g class="l d1">
+    <text x="28" y="64" class="white" font-weight="bold">⚖  COMMIT CRIMES — case file: <tspan class="cyan">my-app</tspan></text>
+    <text x="46" y="84" class="gray">312 commits · 3 suspects · 428 days of activity</text>
+    <text x="46" y="102" class="gray">nothing leaves your machine. the shame stays local.</text>
+  </g>
+
+  <g class="l d2">
+    <rect x="28" y="120" width="62" height="18" rx="3" fill="#c0392b"/>
+    <text x="59" y="133" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">GUILTY</text>
+    <text x="100" y="133" class="white" font-weight="bold">The Serial Fixer <tspan class="gray">──────────────</tspan> <tspan class="red">87 counts</tspan></text>
+    <text x="100" y="151" class="gray">exhibit: "fix the fix that fixed the fix" — star</text>
+  </g>
+
+  <g class="l d3">
+    <rect x="28" y="168" width="62" height="18" rx="3" fill="#c0392b"/>
+    <text x="59" y="181" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">GUILTY</text>
+    <text x="100" y="181" class="white" font-weight="bold">The Night Crawler <tspan class="gray">─────────────</tspan> <tspan class="red">41 counts</tspan></text>
+    <text x="100" y="199" class="gray">41 commits between midnight and 5am. Sleep is for the merged.</text>
+  </g>
+
+  <g class="l d4">
+    <rect x="28" y="216" width="62" height="18" rx="3" fill="#c0392b"/>
+    <text x="59" y="229" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">GUILTY</text>
+    <text x="100" y="229" class="white" font-weight="bold">The Desperado <tspan class="gray">────────────────</tspan> <tspan class="red">12 counts</tspan></text>
+    <text x="100" y="247" class="gray">exhibit: "please work" — star</text>
+  </g>
+
+  <g class="l d5">
+    <rect x="28" y="264" width="62" height="18" rx="3" fill="#c0392b"/>
+    <text x="59" y="277" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">GUILTY</text>
+    <text x="100" y="277" class="white" font-weight="bold">The Friday Gambler <tspan class="gray">────────────</tspan> <tspan class="red">9 counts</tspan></text>
+    <text x="100" y="295" class="gray">Bold. Reckless. Someone's weekend paid for it.</text>
+  </g>
+
+  <g class="l d6">
+    <text x="28" y="325" class="gray" font-style="italic">the jury deliberates…</text>
+  </g>
+
+  <g class="l d7">
+    <rect x="28" y="340" width="604" height="96" rx="6" fill="none" stroke="#3f3f52" stroke-width="1.5"/>
+    <text x="330" y="364" text-anchor="middle" class="white" font-weight="bold">CRIMINAL RECORD — <tspan class="gray">my-app</tspan></text>
+    <text x="330" y="392" text-anchor="middle" font-size="20" font-weight="bold" class="yellow">GRADE: D</text>
+    <text x="330" y="412" text-anchor="middle" class="gray">The evidence rack collapsed under the weight.</text>
+    <text x="330" y="428" text-anchor="middle" class="gray" font-size="11">expose a friend:  npx commit-crimes</text>
+  </g>
+</svg>
