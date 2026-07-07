@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 460" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
   <style>
-    .l { opacity: 0; animation: reveal 14s linear infinite; }
-    @keyframes reveal { to { opacity: 1; } }
-    .d1 { animation-delay: .4s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d2 { animation-delay: 1.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d3 { animation-delay: 2.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d4 { animation-delay: 3.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d5 { animation-delay: 4.2s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d6 { animation-delay: 5.4s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
-    .d7 { animation-delay: 6.8s; animation-duration: .01s; animation-fill-mode: forwards; animation-iteration-count: 1; }
+    @keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+    .l { animation: fadein .45s ease-out backwards; }
+    .d1 { animation-delay: .4s; }
+    .d2 { animation-delay: 1.3s; }
+    .d3 { animation-delay: 2.3s; }
+    .d4 { animation-delay: 3.3s; }
+    .d5 { animation-delay: 4.3s; }
+    .d6 { animation-delay: 5.5s; }
+    .d7 { animation-delay: 6.9s; }
     .white { fill: #e6e6e6; } .gray { fill: #8a8a99; } .red { fill: #ff5f56; }
-    .green { fill: #4ade80; } .cyan { fill: #67e8f9; } .yellow { fill: #fbbf24; }
+    .cyan { fill: #67e8f9; } .yellow { fill: #fbbf24; }
   </style>
 
   <rect width="660" height="460" rx="12" fill="#16161e"/>
